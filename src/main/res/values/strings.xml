@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Movie Database App</string>
+    <string name="loading_movies">Loading movies…</string>
+    <string name="no_movies_found">No movies were found in the JSON file.</string>
+    <string name="movies_loaded_successfully">Loaded %1$d movies successfully.</string>
+    <string name="movies_loaded_with_warnings">Loaded %1$d movies with %2$d warning(s). Invalid fields are shown with placeholders.</string>
+    <string name="movie_poster">Movie poster</string>
+    <string name="unknown_title">Unknown title</string>
+    <string name="year_label">Year: %1$d</string>
+    <string name="genre_label">Genre: %1$s</string>
+    <string name="unknown_year_label">Year: Unknown year</string>
+    <string name="unknown_genre_label">Genre: Unknown genre</string>
+</resources>
